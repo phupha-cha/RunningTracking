@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Read(//Users/ppcyd/.nvm/versions/node/**)",
+      "Read(//opt/homebrew/opt/**)",
+      "Bash(brew list *)"
+    ]
+  }
+}

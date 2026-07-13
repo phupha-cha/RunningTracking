@@ -1,0 +1,2 @@
+export PATH="$HOME/.nvm/versions/node/v22.22.1/bin:$PATH"
+npx lint-staged

@@ -1,0 +1,22 @@
+{
+  "name": "running-tracking",
+  "private": true,
+  "scripts": {
+    "dev:web": "npm --prefix apps/web run dev",
+    "dev:api": "npm --prefix apps/api run start:dev",
+    "build:web": "npm --prefix apps/web run build",
+    "build:api": "npm --prefix apps/api run build",
+    "lint": "npm --prefix apps/web run lint && npm --prefix apps/api run lint",
+    "db": "docker compose up -d mongo",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^17.0.8",
+    "prettier": "^3.9.5"
+  },
+  "lint-staged": {
+    "apps/web/**/*.{ts,tsx,css}": "prettier --write",
+    "apps/api/**/*.ts": "prettier --write"
+  }
+}
